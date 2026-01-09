@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Summary</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #dcdcdc, #f0f0f0);
+            color: #333;
+            padding: 40px;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        .transcript-box {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            max-width: 900px;
+            margin: auto;
+        }
+        p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <h1>Transcript Summary</h1>
+    <div class="transcript-box">
+    {% if transcript and summary %}
+        <h2>Transcript:</h2>
+        <p>{{ transcript }}</p>
+        <hr>
+        <h2>Summary:</h2>
+        <p>{{ summary }}</p>
+    {% else %}
+        <p>No data found. Please upload an audio file.</p>
+    {% endif %}
+</div>
+</body>
+</html>
